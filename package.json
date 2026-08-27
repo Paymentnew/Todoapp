@@ -6,7 +6,7 @@
     "docs"
   ],
   "scripts": {
-    "build": "npm --prefix docs run build",
+    "build": "npm --prefix docs run build && rm -rf dist && cp -R docs/dist dist",
     "start": "npm --prefix docs run start"
   }
 }
