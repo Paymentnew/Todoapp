@@ -1,0 +1,12 @@
+{
+  "name": "todoapp",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "docs"
+  ],
+  "scripts": {
+    "build": "npm --prefix docs run build",
+    "start": "npm --prefix docs run start"
+  }
+}
